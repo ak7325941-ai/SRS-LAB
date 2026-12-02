@@ -1,12 +1,7 @@
 [DOCUMENT]
-TITLE: SRS - Student Portal
-
-[SECTION]
-TITLE: 1. Introduction
+TITLE: Hello World SRS
 
 [REQUIREMENT]
 UID: REQ-001
-TITLE: User Registration
-STATEMENT: >>>
-The system shall allow new users to register.
-<<<
+TITLE: Greeting
+STATEMENT: The system shall display "Hello, World" on startup.
