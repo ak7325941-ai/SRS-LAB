@@ -1,0 +1,31 @@
+[DOCUMENT]
+TITLE: UniRide Vision - Lab 2
+
+[REQUIREMENT]
+UID: VIS-PROBLEM
+STATEMENT: Students and staff travel to campus on about 25 university buses on Peshawar routes. Seats are written in a paper register, and fees are paid at the accounts counter. Nobody can tell where a bus is or whether it is full. Passengers wait at stops without any information. Some routes run overcrowded while others run nearly empty. Every month, fee disputes take the time of the transport in-charge and accounts staff. Parents cannot tell whether their child has boarded the bus. The university has no reliable data on demand per route, so it cannot plan its fleet properly.
+
+[REQUIREMENT]
+UID: VIS-VISION
+STATEMENT: For students, staff and parents who need dependable daily transport, UniRide is a campus transport management system that lets users book a seat, check fee status and follow bus status in one place. Unlike paper registers and counter payments, UniRide gives the transport office live seat availability and demand data for every route.
+
+[REQUIREMENT]
+UID: VIS-OBJ-1
+STATEMENT: Objective 1 - Faster seat registration. Measure: Staff hours spent registering seats at semester start. Target: From about 3 working days to under 1 hour within one term.
+
+[REQUIREMENT]
+UID: VIS-OBJ-2
+STATEMENT: Objective 2 - Fewer fee disputes. Measure: Disputes handled by the accounts office per month. Target: At least 70 percent fewer within two terms.
+
+[REQUIREMENT]
+UID: VIS-OBJ-3
+STATEMENT: Objective 3 - Less overcrowding. Measure: Share of trips with more passengers than seats. Target: Under 5 percent of trips within one term.
+
+[REQUIREMENT]
+UID: VIS-SCOPE-IN
+STATEMENT: In Scope: 1. Seat booking and cancellation, 2. Fee payment status per student, 3. Trip start and end reporting by drivers, 4. Passenger list per bus for gate security.
+
+[REQUIREMENT]
+UID: VIS-SCOPE-OUT
+STATEMENT: Out of Scope: 1. Route planning and optimisation, 2. Vehicle maintenance management, 3. Driver payroll, 4. Building a payment gateway.
+
