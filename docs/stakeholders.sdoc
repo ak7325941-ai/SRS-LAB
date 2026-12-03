@@ -1,0 +1,87 @@
+[DOCUMENT]
+TITLE: UniRide Stakeholder Register - Lab 3
+
+[REQUIREMENT]
+UID: STK-01
+TITLE: Student commuters
+STATEMENT: Category: User. Interest: High. Influence: High. Concerns: I want a guaranteed seat and I do not want to wait without information. Strategy: Manage closely: interviews and review of every release.
+
+[REQUIREMENT]
+UID: STK-02
+TITLE: Staff commuters
+STATEMENT: Category: User. Interest: High. Influence: Low. Concerns: I want a reliable seat on time so I am not late for class or duty. Strategy: Keep informed: regular updates and consultation.
+
+[REQUIREMENT]
+UID: STK-03
+TITLE: Transport in-charge
+STATEMENT: Category: Operator. Interest: High. Influence: High. Concerns: Fewer complaints, keeping control of route allotment. Strategy: Manage closely: interviews and review of every release.
+
+[REQUIREMENT]
+UID: STK-04
+TITLE: Accounts officer
+STATEMENT: Category: Operator. Interest: High. Influence: Medium. Concerns: I want correct fee records so I do not face disputes every month. Strategy: Keep informed: regular updates and consultation.
+
+[REQUIREMENT]
+UID: STK-05
+TITLE: Drivers
+STATEMENT: Category: User. Interest: High. Influence: Medium. Concerns: I want a clear passenger list and clear trip timings. Strategy: Keep informed: regular updates and consultation.
+
+[REQUIREMENT]
+UID: STK-06
+TITLE: Parent
+STATEMENT: Category: Affected. Interest: High. Influence: Low. Concerns: I want to know whether my child has boarded the bus safely. Strategy: Keep informed: regular updates and consultation.
+
+[REQUIREMENT]
+UID: STK-07
+TITLE: Gate security
+STATEMENT: Category: Affected. Interest: Medium. Influence: Low. Concerns: I want a correct passenger list per bus to check at the gate. Strategy: Keep informed: regular updates and consultation.
+
+[REQUIREMENT]
+UID: STK-08
+TITLE: IT department
+STATEMENT: Category: Operator. Interest: Medium. Influence: High. Concerns: I want a system that is easy to host and support on one server. Strategy: Manage closely: interviews and review of every release.
+
+[REQUIREMENT]
+UID: STK-09
+TITLE: Vice chancellor's office
+STATEMENT: Category: Sponsor. Interest: Low. Influence: High. Concerns: I want fewer complaints and proper use of the transport budget. Strategy: Keep satisfied: report at milestones.
+
+[REQUIREMENT]
+UID: STK-10
+TITLE: Bus workshop
+STATEMENT: Category: Supplier. Interest: Low. Influence: Low. Concerns: I want clear information about which buses are in use. Strategy: Monitor: check occasionally.
+
+[REQUIREMENT]
+UID: STK-11
+TITLE: Students with mobility needs
+STATEMENT: Category: User. Interest: High. Influence: Low. Concerns: I want a seat I can reach easily and help when I board. Strategy: Keep informed: regular updates and consultation.
+
+[REQUIREMENT]
+UID: STK-12
+TITLE: Traffic authority
+STATEMENT: Category: Regulator. Interest: Low. Influence: Medium. Concerns: I want buses to follow traffic rules and permitted routes. Strategy: Monitor: check occasionally.
+
+[REQUIREMENT]
+UID: GRID-RULE
+TITLE: Grid rule
+STATEMENT: Grid rule used: High power means INFLUENCE is High. Higher interest means INTEREST is Medium or High. Manage closely is High power and higher interest. Keep satisfied is High power and lower interest. Keep informed is lower power and higher interest. Monitor is lower power and lower interest. Every stakeholder sits in exactly one quadrant.
+
+[REQUIREMENT]
+UID: GRID-MANAGE
+TITLE: Grid - Manage closely
+STATEMENT: Manage closely: STK-01 Student commuters, STK-03 Transport in-charge, STK-08 IT department. STK-01 is High interest and High influence so must be involved in every decision. STK-03 is High interest and High influence so must be involved in every decision. STK-08 is Medium interest and High influence so must be involved in every decision.
+
+[REQUIREMENT]
+UID: GRID-SATISFIED
+TITLE: Grid - Keep satisfied
+STATEMENT: Keep satisfied: STK-09 Vice chancellor's office. STK-09 is Low interest and High influence so report at milestones only, because the sponsor has high influence but low daily interest.
+
+[REQUIREMENT]
+UID: GRID-INFORMED
+TITLE: Grid - Keep informed
+STATEMENT: Keep informed: STK-02 Staff commuters, STK-04 Accounts officer, STK-05 Drivers, STK-06 Parent, STK-07 Gate security, STK-11 Students with mobility needs. STK-02 is High interest and Low influence so update and consult. STK-04 is High interest and Medium influence so update and consult. STK-05 is High interest and Medium influence so update and consult. STK-06 is High interest and Low influence so update and consult. STK-07 is Medium interest and Low influence so update and consult. STK-11 is High interest and Low influence so update and consult.
+
+[REQUIREMENT]
+UID: GRID-MONITOR
+TITLE: Grid - Monitor
+STATEMENT: Monitor: STK-10 Bus workshop, STK-12 Traffic authority. STK-10 is Low interest and Low influence so check occasionally. STK-12 is Low interest and Medium influence so check occasionally.
