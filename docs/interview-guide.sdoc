@@ -1,0 +1,67 @@
+[DOCUMENT]
+TITLE: UniRide Interview Guide - Lab 5
+
+[REQUIREMENT]
+UID: INT-CONSENT
+TITLE: Consent
+STATEMENT: Consent - Answers are anonymous for coursework only. You can stop at any time.
+
+[REQUIREMENT]
+UID: INT-Q01
+TITLE: Q1 - Role and buses
+STATEMENT: Q1 - Please describe your role in transport. Seeks Role. Probe 1 - How many buses and routes do you manage. Probe 2 - Who helps you in the first week.
+
+[REQUIREMENT]
+UID: INT-Q02
+TITLE: Q2 - Daily work
+STATEMENT: Q2 - Walk me through a normal day of transport work. Seeks Current process. Probe 1 - What is the first task in the morning. Probe 2 - What is the last task in the evening.
+
+[REQUIREMENT]
+UID: INT-Q03
+TITLE: Q3 - Student gets a seat
+STATEMENT: Q3 - Walk me through how a student gets a seat today, from first request to first ride. Seeks Current process. Probe 1 - Where does the student apply. Probe 2 - How long does the student wait.
+
+[REQUIREMENT]
+UID: INT-Q04
+TITLE: Q4 - Allotment decision
+STATEMENT: Q4 - How do you decide which student rides which bus. Seeks Allotment rules. Probe 1 - What happens when a route is full. Probe 2 - Who gets priority when seats are few.
+
+[REQUIREMENT]
+UID: INT-Q05
+TITLE: Q5 - Last seat dispute
+STATEMENT: Q5 - Tell me about the last time a seat dispute happened. Seeks Pain, real example. Probe 1 - What happened next. Probe 2 - How was it solved.
+
+[REQUIREMENT]
+UID: INT-Q06
+TITLE: Q6 - First week pain
+STATEMENT: Q6 - What takes most of your time in the first week of a semester. Seeks Pain. Probe 1 - Which task is repeated the most. Probe 2 - Which task could be done faster.
+
+[REQUIREMENT]
+UID: INT-Q07
+TITLE: Q7 - Fee check
+STATEMENT: Q7 - How do you check if a student has paid the fee. Seeks Current process. Probe 1 - Where do you get the fee list. Probe 2 - What happens if the fee list is late.
+
+[REQUIREMENT]
+UID: INT-Q08
+TITLE: Q8 - Late bus
+STATEMENT: Q8 - Tell me about the last time a bus was late. Seeks Pain, real example. Probe 1 - How did students find out. Probe 2 - What did you do after that.
+
+[REQUIREMENT]
+UID: INT-Q09
+TITLE: Q9 - Rules that limit
+STATEMENT: Q9 - Which university or accounts rules limit how you allot seats. Seeks Constraints. Probe 1 - Which rule causes most problems. Probe 2 - Which rule cannot be changed.
+
+[REQUIREMENT]
+UID: INT-Q10
+TITLE: Q10 - Information to students
+STATEMENT: Q10 - How do students find out about their bus and seat today. Seeks Communication. Probe 1 - How do students ask about delays. Probe 2 - What information do parents ask for.
+
+[REQUIREMENT]
+UID: INT-Q11
+TITLE: Q11 - One change
+STATEMENT: Q11 - If one thing changed next semester, what should it be. Seeks Priority. Probe 1 - Why is that the most important. Probe 2 - What would happen if it did not change.
+
+[REQUIREMENT]
+UID: INT-Q12
+TITLE: Q12 - Success check
+STATEMENT: Q12 - How will you know the new system is working well. Seeks Success criteria. Probe 1 - What number would you check each week. Probe 2 - What complaint should go down first.
